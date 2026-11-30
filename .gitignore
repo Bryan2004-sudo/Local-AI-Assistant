@@ -1,0 +1,15 @@
+.venv/
+.audit-venv/
+__pycache__/
+*.py[cod]
+*.before-*
+*.vault
+*.novabackup
+*.db
+*.sqlite*
+.env
+.env.*
+models/
+build/
+dist/
+*.exe
